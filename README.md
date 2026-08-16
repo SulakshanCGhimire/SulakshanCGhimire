@@ -31,6 +31,7 @@ Outside of academics, I enjoy contributing to projects, participating in hackath
 - 🌱 Open Source
 - 📚 Data Structures & Algorithms
 
+
 ---
 
 # 💻 Tech Stack
