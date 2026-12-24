@@ -1,143 +1,58 @@
 <h1 align="center">Hi 👋, I'm Sulakshan Chandra Ghimire</h1>
 
-<h3 align="center">
-Python Developer • Backend Engineer • AI & Data Enthusiast
-</h3>
+<p align="center">Computer Engineering student from Pokhara, Nepal 🇳🇵<br>I build backends, computer vision apps and data tools.</p>
 
+I like knowing what happens between the request and the response. I write backends in Go, data tools in Python, and I'm working toward agents that can clean, explore and model data on their own.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=900&lines=Building+Software+That+Solves+Real+Problems;Python+•+Flask+•+Machine+Learning;Backend+Development+%7C+Open+Source;Learning+by+Building;Always+Curious+🚀"/>
-</p>
+Outside classes I join hackathons, solve algorithm problems, contribute to projects and explore new tech.
 
----
+## Projects
 
-# 👋 About Me
+### 📸 [Smart Attendance](https://github.com/SulakshanCGhimire/smart-attendance)
+Marks attendance by face recognition from a webcam.
+- Liveness check based on eye movement before matching a face
+- Voice alert for unknown faces
+- Admin and student dashboards, with daily and monthly CSV reports
 
-I'm **Sulakshan Chandra Ghimire**, a Computer Engineering student from **Pokhara, Nepal 🇳🇵**.
+`Python` `Flask` `face_recognition` `OpenCV` `React` `MySQL`
 
-I enjoy designing and building software that solves practical problems. My interests span **backend development**, **machine learning**, **data analysis**, and **developer tools**. I enjoy turning ideas into real applications while continuously improving my understanding of software engineering.
-
-Outside of academics, I enjoy contributing to projects, participating in hackathons, solving algorithmic problems, and exploring new technologies.
-
----
-
-# 🔭 Current Focus
-
-- 🐍 Python Development
-- ⚙️ Backend Engineering with Flask
-- 🤖 Machine Learning
-- 📊 Data Analysis
-- 🌐 REST API Development
-- 🌱 Open Source
-- 📚 Data Structures & Algorithms
-
-
----
-
-# 💻 Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=flask" />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap" />
-</p>
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,vscode" />
-</p>
-
-### Libraries
-
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-
----
-
-# 🚀 Featured Projects
+### 💳 [MiniPay](https://github.com/SulakshanCGhimire/minipay)
+A digital wallet API: deposits, transfers and transaction history, with JWT auth and bcrypt password hashing. Balance updates and the transfer record are saved in one database transaction.  
+`Go` `Gin` `GORM` `MySQL`
 
 ### 📊 Survey Analyzer
-
-Analyze survey datasets using Python with automated visualizations and report generation.
-
----
-
-### 🎨 CodeVisual
-
-An AI-assisted platform that helps learners understand programming through interactive code execution visualization.
-
----
-
-### 💳 MiniPay
-
-A digital payment platform prototype inspired by modern fintech applications with a clean and scalable architecture.
-
----
+Takes survey datasets and produces visualizations and reports automatically.  
+`Python` `Pandas`
 
 ### 🤖 Machine Learning Projects
+Experiments across classification, regression, computer vision and natural language processing.  
+`Python` `Scikit-learn`
 
-A collection of projects exploring classification, regression, computer vision, and natural language processing.
+## What I work with
 
----
+<img src="https://skillicons.dev/icons?i=go,python,java,c,cpp,js,ts,flask,react,html,css,bootstrap,mysql,sqlite,git,github,docker,linux,bash,vscode&perline=10" alt="Go, Python, Java, C, C++, JavaScript, TypeScript, Flask, React, HTML, CSS, Bootstrap, MySQL, SQLite, Git, GitHub, Docker, Linux, Bash, VS Code"/>
 
-### 📚 Java DSA
-
-Well-documented implementations of Data Structures and Algorithms in Java.
-
----
-
-# 📈 GitHub Statistics
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=SulakshanCGhimire&theme=tokyonight&hide_border=true"/>
-
+<p>
+  <img src="https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white" alt="Gin"/>
+  <img src="https://img.shields.io/badge/GORM-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="GORM"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
 </p>
 
----
+**Focus and interests:** backend engineering, REST APIs, machine learning, data analysis, developer tools, open source
 
-# 📈 Contribution Activity
+## Activity
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SulakshanCGhimire&theme=tokyo-night&hide_border=true"/>
-
+  <img src="https://streak-stats.demolab.com?user=SulakshanCGhimire&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SulakshanCGhimire/SulakshanCGhimire/output/snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/SulakshanCGhimire/SulakshanCGhimire/output/snake.svg" width="100%" alt="Snake eating my contribution graph"/>
+  </picture>
 </p>
-
----
-
-# 📌 Interests
-
-- Backend Engineering
-- Artificial Intelligence
-- Machine Learning
-- Data Analysis
-- Software Engineering
-- Developer Tools
-- Open Source Software
-
----
 
 # 🤝 Let's Connect
 
@@ -160,13 +75,3 @@ Well-documented implementations of Data Structures and Algorithms in Java.
 ---
 
 <div align="center">
-
-### Thanks for visiting!
-
-I enjoy collaborating on interesting projects and learning from the open-source community.
-
-If something here interests you, feel free to connect or explore my repositories.
-
-⭐ Happy Coding!
-
-</div>
